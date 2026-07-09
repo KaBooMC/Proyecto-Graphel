@@ -9,12 +9,16 @@ header {
     padding: 1px;
 }
 
+header h1 .azul {
+    color: #0aa6cd;
+}
+
 header nav a {
     color: #fff;
     text-decoration: none;
 }
 nav a:hover {
-    color: #62dffe;
+    color: #0aa6cd;
 }
 
 .Inicio {
@@ -39,9 +43,25 @@ nav a:hover {
     color: #fff;
     padding: 10px;
 }
+.listas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+}
+.listas .item {
+    text-align: center;
+    width: 300px;
+}
+
+.listas img {
+    width: 100px;
+    height: auto;
+    margin-bottom: 1px;
+}
 
 footer {
-    background-color: #2a2929;
+    background-color: #0aa6cd;
     color: #fff;
     text-align: center;
     padding: 10px;

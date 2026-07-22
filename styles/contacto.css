@@ -7,11 +7,34 @@ header {
     background-color: #2a2929;
     color: #fff;
     padding: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 200px;
+}
+
+header h1 .azul {
+    color: #0aa6cd;
 }
 
 header nav a {
     color: #fff;
     text-decoration: none;
+    margin: 20px;
+}
+nav a:hover {
+    color: #0aa6cd;
+}
+.boletin {
+    background-color: #2a2929;
+    color: #fff;
+    padding: 10px;
+}
+button{
+    background-color: #fdbc3a;
+    color: #fff;
+    padding: 10px;
 }
 footer {
     background-color: #0aa6cd;

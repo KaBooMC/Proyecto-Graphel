@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     padding: 0;
@@ -7,12 +11,69 @@ header {
     background-color: #2a2929;
     color: #fff;
     padding: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 200px;
+}
+
+header h1 .azul {
+    color: #0aa6cd;
 }
 
 header nav a {
     color: #fff;
     text-decoration: none;
+    margin: 20px;
 }
+
+nav a:hover {
+    color: #0aa6cd;
+}
+
+.boletin {
+    background-color: #2a2929;
+    color: #fff;
+    padding: 10px;
+}
+
+button {
+    background-color: #fdbc3a;
+    color: #fff;
+    padding: 10px;
+}
+
+.contenedor-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px;
+}
+
+.lado-izquierdo {
+    width: 65%;
+}
+
+.caja-servicio {
+    background-color: #e6e6e6; 
+    border: 1px solid #ccc;   
+    padding: 20px;
+    margin-bottom: 20px;  
+}     
+
+.caja-servicio h3 {
+    margin-top: 0;
+}
+
+.sobreNosotros {
+    background-color: #2a2929;
+    color: #ffffff;           
+    padding: 20px;            
+    width: 30%;               
+}
+
 footer {
     background-color: #0aa6cd;
     color: #fff;

@@ -10,12 +10,15 @@ body {
 header {
     background-color: #2a2929;
     color: #fff;
-    padding: 1px;
+    border-bottom: 4px solid #0aa6cd;
+    padding: 15px 50px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-left: 20px;
-    padding-right: 200px;
+}
+
+header h1 {
+    margin: 0;
 }
 
 header h1 .azul {
@@ -25,24 +28,63 @@ header h1 .azul {
 header nav a {
     color: #fff;
     text-decoration: none;
-    margin: 20px;
+    margin-left: 20px;
 }
 
 nav a:hover {
     color: #0aa6cd;
 }
 
+.Inicio {
+    background-image: url('../assets/images/cabecera.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.Inicio h2 {
+    font-size: 35px;
+}
+
 .boletin {
     background-color: #2a2929;
     color: #fff;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boletin h2 {
+    margin: 0;
+}
+
+.formulario-email {
+    display: flex;
+    align-items: center;
+}
+
+.boletin input {
     padding: 10px;
+    border: none;
+    outline: none;
 }
 
 button {
-    background-color: #fdbc3a;
+    background-color: #f88a2b;
     color: #fff;
-    padding: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
 }
+
 
 .contenedor-flex {
     display: flex;
